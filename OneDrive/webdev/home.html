@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tesra Travelers Agency - Discover Kenya</title>
+</head>
+<body>
+    <header>
+        <h1>Tesra Travelers Agency</h1>
+        <nav>
+            <ul style="list-style: none; padding: 0;">
+                <li style="display: inline; margin-right: 20px;"><a href="#" onclick="showSection('home'); return false;">Home</a></li>
+                <li style="display: inline; margin-right: 20px;"><a href="#" onclick="showSection('services'); return false;">Services</a></li>
+                <li style="display: inline; margin-right: 20px;"><a href="#" onclick="showSection('about'); return false;">About</a></li>
+                <li style="display: inline; margin-right: 20px;"><a href="#" onclick="showSection('contact'); return false;">Contact</a></li>
+                <li style="display: inline;"><a href="#" onclick="showSection('login'); return false;">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+     <section id="home">
+        <h2>Welcome to Tesra Travelers Agency</h2>
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&h=500&q=80" alt="Exotic beach destination with crystal clear waters and palm trees">
+        <p>Discover Kenya with Tesra Travelers Agency</p>
+        <p>Your journey to unforgettable destinations begins here</p>
+        <a href="#" onclick="showSection('services'); return false;">Explore Destinations</a>
+    </section>
+
+    <section id="welcome-kenya" style="display: none;">
+        <h2>Welcome to Kenya</h2>
+        <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=600&h=400&q=80" alt="Kenya wildlife">
+        <p>Kenya is a country of dramatic extremes and classic contrasts. Deserts and alpine snows; forests and open plains; the metropolis of Nairobi and colorful tribal cultures; freshwater lakes and coral reefs.</p>
+        <p>For many people, Kenya is East Africa, and it's true that this is one of the most diverse, rewarding destinations in Africa. Kenya offers the visitor a chance to experience a natural world unchanged by the passage of time.</p>
+        <p>The Kenyan wilderness is home to an endless array of ecosystems, the staging ground for natural cycles of life, death and regeneration as old as the planet itself.</p>
+        <p>This is a land of endless potential for the wildlife enthusiast. From the highlands to the coast, Kenya provides a range of environments for a diverse range of wildlife.</p>
+    </section>
+
+    <section id="travel-tips" style="display: none;">
+        <h2>Travel Tips for Kenya</h2>
+        <ul>
+            <li>Always carry cash as many local vendors don't accept credit cards</li>
+            <li>Respect local customs and dress modestly when visiting traditional communities</li>
+            <li>Stay hydrated and use sunscreen, as the equatorial sun can be intense</li>
+            <li>Learn a few basic Swahili phrases to enhance your experience with locals</li>
+            <li>Book accommodations and safaris in advance during peak season (July-September)</li>
+        </ul>
+    </section>
+
+    <section id="offers" style="display: none;">
+        <h2>Upcoming Offers for April Holiday</h2>
+        <table border="1">
+            <tr>
+                <th>Package Name</th>
+                <th>Price</th>
+                <th>Duration</th>
+                <th>Inclusions</th>
+            </tr>
+            <tr>
+                <td>Kenyan Safari Adventure</td>
+                <td>$199 (ksh25,000)</td>
+                <td>7 days</td>
+                <td>Flights first class, 4-star lodges, meals, game drives, park fees</td>
+            </tr>
+            <tr>
+                <td>Coastal Kenya Escape</td>
+                <td>$299 (ksh50,000)</td>
+                <td>14 days</td>
+                <td>Private flight, 5-star beach resort, breakfast, 3 excursions</td>
+            </tr>
+            <tr>
+                <td>Kenya Cultural Immersion</td>
+                <td>$599 (ksh78,000)</td>
+                <td>14 days</td>
+                <td>Flights, mixed accommodations, most meals, cultural experiences</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="book" style="display: none;">
+        <h2>Book Your Dream Vacation</h2>
+        <p>Thank you for your booking request! We will contact you shortly to confirm your reservation.</p>
+        <form>
+            <label for="name">Full Name</label><br>
+            <input type="text" id="name" name="name" placeholder="John Doe" required><br>
+            <label for="email">Email Address</label><br>
+            <input type="email" id="email" name="email" placeholder="john@example.com" required><br>
+            <label for="phone">Phone Number</label><br>
+            <input type="tel" id="phone" name="phone" placeholder="+1234567890" required><br>
+            <label for="destination">Select Destination</label><br>
+            <select id="destination" name="destination" required>
+                <option value="" disabled selected>Choose a destination</option>
+                <option value="maasai-mara">Maasai Mara National Reserve</option>
+                <option value="diani-beach">Diani Beach</option>
+                <option value="mount-kenya">Mount Kenya</option>
+                <option value="amboseli">Amboseli National Park</option>
+                <option value="lamu">Lamu Island</option>
+                <option value="lake-nakuru">Lake Nakuru National Park</option>
+                <option value="nairobi-park">Nairobi National Park</option>
+                <option value="hells-gate">Hell's Gate National Park</option>
+                <option value="samburu">Samburu National Reserve</option>
+                <option value="watamu">Watamu Marine National Park</option>
+            </select><br>
+            <label for="departure-date">Departure Date</label><br>
+            <input type="date" id="departure-date" name="departure-date" required><br>
+            <label for="travelers">Number of Travelers</label><br>
+            <input type="number" id="travelers" name="travelers" min="1" max="20" value="1" required><br>
+            <label for="comments">Additional Comments</label><br>
+            <textarea id="comments" name="comments" rows="4" placeholder="Tell us about any special requirements or questions you have..."></textarea><br>
+            <input type="submit" value="Book Now">
+        </form>
+    </section>

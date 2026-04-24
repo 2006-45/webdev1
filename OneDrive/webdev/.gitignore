@@ -1,0 +1,8 @@
+# Ignore everything
+/*
+
+# But not these files
+!home.html
+!home1.html
+!services.html
+!/.gitignore
